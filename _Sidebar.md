@@ -1,3 +1,3 @@
-[glowing water](GlowWater.md)
-[black snake](blacksnake.md)
-[test](test)
+* [glowing water](GlowWater.md)
+* [black snake](blacksnake.md)
+* [test](test)
